@@ -20,4 +20,4 @@ Made by a team of four in a 2–3 hour hackathon. It was vibe coded: we gave Cla
 
 ## License
 
-Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Released under the [MIT License](LICENSE).
