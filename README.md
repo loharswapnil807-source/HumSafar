@@ -17,3 +17,7 @@ HTML, CSS and JavaScript. Photos from Wikipedia and Wikimedia Commons.
  
 ## How it was built
 Made by a team of four in a 2–3 hour hackathon. It was vibe coded: we gave Claude our idea, refined it into a detailed prompt, then generated and iterated on the site.
+
+## License
+
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
